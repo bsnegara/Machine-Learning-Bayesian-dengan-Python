@@ -1,0 +1,5 @@
+derajat  1: sigma latih 13.50 | RMSE uji  15.80 | efek libur  -56.6 MW
+derajat  2: sigma latih 11.59 | RMSE uji  13.54 | efek libur  -55.6 MW
+derajat  3: sigma latih 10.88 | RMSE uji  12.50 | efek libur  -55.6 MW
+derajat  6: sigma latih 10.84 | RMSE uji  12.41 | efek libur  -55.5 MW
+derajat 10: sigma latih 10.78 | RMSE uji  12.38 | efek libur  -55.3 MW

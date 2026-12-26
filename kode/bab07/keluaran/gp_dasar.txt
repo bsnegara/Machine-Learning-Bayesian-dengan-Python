@@ -1,0 +1,6 @@
+tebakan awal ell=   5.0: log ML   -139.57
+tebakan awal ell= 200.0: log ML   -112.84
+optimum: ell = 15.5 hari, sf = 0.51 m, sn = 0.082 m, log ML 208.81
+hari    300: 3.16 m +- 0.11
+hari    435: 2.64 m +- 0.98
+hari   1100: 2.61 m +- 0.99

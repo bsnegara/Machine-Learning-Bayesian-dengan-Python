@@ -1,0 +1,4 @@
+Stasiun A (n=100): padat 0.471 telat 0.298 bersih 0.096 fasilitas 0.135
+Stasiun B (n= 60): padat 0.344 telat 0.406 bersih 0.109 fasilitas 0.141
+porsi 'padat' A - B: +0.127, 95% [-0.024, +0.274]
+P(porsi 'padat' A > B) = 0.950

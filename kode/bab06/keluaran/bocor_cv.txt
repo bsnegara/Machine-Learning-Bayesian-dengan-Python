@@ -1,0 +1,5 @@
+pasien 4000, proporsi rawat ulang 0.137
+tanpa fitur bocor  : AUC CV 0.683
+dengan fitur bocor : AUC CV 0.878
+CV acak (RS sudah dikenal) : AUC 0.739 +- 0.029
+CV per RS (RS baru)        : AUC 0.681 +- 0.024

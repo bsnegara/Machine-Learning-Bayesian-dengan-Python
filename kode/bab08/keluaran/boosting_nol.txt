@@ -1,0 +1,3 @@
+boosting dari nol: pohon optimal 147, RMSE log uji 0.155, setelah 600 pohon 0.162
+HistGradientBoosting: 54 iterasi, RMSE log uji 0.158
+(derau pembangkit data: simpangan baku log 0.150)

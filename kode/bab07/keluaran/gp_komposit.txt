@@ -1,0 +1,6 @@
+musiman : skala 1.07, meluruh dalam 580 hari
+gangguan: skala 0.19, panjang 5.5 hari
+hari 435 (sensor mati): 2.90 m +- 0.35
+puncak ramalan: hari 1053, 3.50 m +- 0.57
+peluang maksimum melewati 3.8 m: 0.15
+cakupan selang 95% pada 120 hari ke depan: 1.00

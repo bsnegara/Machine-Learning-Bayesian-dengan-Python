@@ -1,0 +1,9 @@
+kalibrasi per kelompok (rerata prediksi vs frekuensi lulus):
+  kota: prediksi 0.478, sebenarnya 0.469
+  3T  : prediksi 0.376, sebenarnya 0.413
+aturan seleksi           kota: terpilih  TPR   3T: terpilih  TPR
+peringkat peluang         0.244  0.396    0.117  0.232  lulus/penerima 0.774
+peringkat nilai tes       0.255  0.396    0.096  0.195  lulus/penerima 0.746
+TPR disamakan             0.209  0.344    0.183  0.346  lulus/penerima 0.776
+model + asal daerah       0.233  0.382    0.137  0.267  lulus/penerima 0.776
+kalibrasi model + asal daerah: kota 0.467 vs 0.469, 3T 0.396 vs 0.413

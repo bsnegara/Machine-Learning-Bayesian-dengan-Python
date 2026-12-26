@@ -1,0 +1,5 @@
+proporsi sampel : 0.075
+modus posterior : 0.080
+rerata posterior: 0.095
+selang 95%      : [0.03, 0.20]
+P(p > 0.10)     : 0.363

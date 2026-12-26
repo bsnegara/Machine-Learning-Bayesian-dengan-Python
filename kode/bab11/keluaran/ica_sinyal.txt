@@ -1,0 +1,4 @@
+FastICA dari nol konvergen dalam 4 iterasi
+|korelasi| sumber-taksiran (nol)   : [1.000 1.000 1.000]
+|korelasi| sumber-taksiran (sklearn): [1.000 1.000 1.000]
+|korelasi| sumber-sensor mentah    : [0.858 0.723 0.770]

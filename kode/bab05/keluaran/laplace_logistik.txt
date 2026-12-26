@@ -1,0 +1,4 @@
+w_MAP = [-1.087 -1.049 -0.479] | sd = [0.276 0.296 0.268]
+tipikal (IPK 3,0; hadir 85%)      : MAP 0.212 | Bayes MC 0.216 | probit 0.216
+di tepi data (IPK 2,0; hadir 60%) : MAP 0.875 | Bayes MC 0.847 | probit 0.847
+jauh di luar (IPK 1,2; hadir 35%) : MAP 0.991 | Bayes MC 0.971 | probit 0.962

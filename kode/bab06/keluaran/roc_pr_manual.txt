@@ -1,0 +1,5 @@
+AUC trapesium 0.7435 | AUC peringkat 0.7435 | sklearn 0.7435
+AP manual 0.3140 | sklearn 0.3140 | prevalensi 0.120
+ 50 pasien teratas: presisi 0.42, recall 0.17
+100 pasien teratas: presisi 0.40, recall 0.33
+200 pasien teratas: presisi 0.30, recall 0.50

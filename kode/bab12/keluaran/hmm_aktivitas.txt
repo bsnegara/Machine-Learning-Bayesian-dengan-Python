@@ -1,0 +1,6 @@
+log-likelihood barisan: 809.1
+per detik (tanpa HMM) : akurasi 0.842, pergantian aktivitas 320
+filter (forward saja) : akurasi 0.951, pergantian aktivitas  67
+smoothing (fwd-bwd)   : akurasi 0.979, pergantian aktivitas  47
+Viterbi               : akurasi 0.978, pergantian aktivitas  45
+pergantian sebenarnya: 54

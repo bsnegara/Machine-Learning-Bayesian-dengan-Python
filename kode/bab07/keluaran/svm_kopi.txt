@@ -1,0 +1,5 @@
+proporsi lolos mutu: 0.32
+Pegasos linear  : akurasi uji 0.795
+SVM RBF         : akurasi uji 0.900 (C=100, gamma=0.1)
+SVM linear (SVC): akurasi uji 0.795
+vektor pendukung: RBF 102, linear 216 dari 400

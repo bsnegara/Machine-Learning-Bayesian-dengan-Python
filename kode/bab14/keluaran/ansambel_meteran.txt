@@ -1,0 +1,6 @@
+satu jaringan: akurasi 0.846, NLL uji 0.472
+ansambel lima: akurasi 0.857, NLL uji 0.438
+masukan  entropi(satu)  entropi(ansambel)  beda pendapat  lolos p>=0,9
+angka            0.47               0.49          0.021        48.8%
+huruf            0.58               0.62          0.036        33.2%
+derau            0.52               0.68          0.124        17.7%

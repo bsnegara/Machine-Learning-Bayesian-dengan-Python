@@ -1,0 +1,4 @@
+GPS mentah   : RMSE 12.01 m
+filter Kalman: RMSE  6.02 m (ada sinyal), 35.47 m (hilang)
+penghalus RTS: RMSE  3.92 m (ada sinyal),  5.95 m (hilang)
+simpangan baku posisi di akhir celah: filter 70.8 m, penghalus 4.6 m

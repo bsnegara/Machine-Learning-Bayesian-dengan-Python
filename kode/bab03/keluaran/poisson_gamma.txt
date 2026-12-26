@@ -1,0 +1,6 @@
+data per menit: [10, 21, 10, 17, 20, 16, 16, 14, 19, 14, 23, 17]
+MLE (rerata sampel)  : 16.42
+prior    rerata 15.00, 95% [10.12, 20.82]
+posterior rerata 16.21, 95% [14.17, 18.39]
+n= 3: prediktif 90% [8, 21], lebar 13 | plug-in Poisson 90% [8, 20]
+n=12: prediktif 90% [10, 23], lebar 13 | plug-in Poisson 90% [10, 23]

@@ -1,0 +1,9 @@
+proporsi varians: [0.25  0.209 0.143 0.057 0.052 0.048]
+kumulatif 3 komponen: 0.602
+muatan komponen 1-3 (paling banyak 5 butir dengan |muatan| > 0.3):
+  PC1: syarat(+0.39), jelas_alur(+0.38), papan_info(+0.36), online(+0.34), biaya(+0.33)
+  PC2: sabar(-0.42), sapa(-0.39), sopan(-0.37), antre(-0.36), tepat_waktu(-0.34)
+  PC3: papan_info(-0.36), syarat(-0.35), antre(+0.34), jelas_alur(-0.33)
+q=1: RMSE rekonstruksi 0.840 poin skala
+q=3: RMSE rekonstruksi 0.612 poin skala
+q=6: RMSE rekonstruksi 0.477 poin skala

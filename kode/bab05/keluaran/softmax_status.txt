@@ -1,0 +1,7 @@
+cross-entropy 0.6144 | akurasi 0.738
+matriks konfusi (baris = sebenarnya, kolom = prediksi)
+  tepat: [781  22  17]
+  telat: [181  30  33]
+  putus: [43 19 74]
+yang sebenarnya putus: rerata P(putus) 0.444
+proporsi dengan P(putus) > 0.3: 0.63

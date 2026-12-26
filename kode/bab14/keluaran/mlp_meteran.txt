@@ -1,0 +1,9 @@
+data latih (8000, 126), data uji (2000, 126)
+regresi logistik: akurasi uji 0.795
+MLP 126-64-10
+epoch  1: rugi latih 1.550, akurasi latih 0.564, uji 0.554
+epoch  2: rugi latih 1.000, akurasi latih 0.754, uji 0.727
+epoch  5: rugi latih 0.585, akurasi latih 0.837, uji 0.802
+epoch 10: rugi latih 0.442, akurasi latih 0.869, uji 0.828
+epoch 20: rugi latih 0.322, akurasi latih 0.905, uji 0.845
+kekeliruan terbanyak: 7->1 (21x), 5->9 (21x), 8->0 (19x), 8->9 (16x)

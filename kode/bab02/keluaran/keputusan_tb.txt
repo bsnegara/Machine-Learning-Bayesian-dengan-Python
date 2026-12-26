@@ -1,0 +1,5 @@
+aturan            ambang  dirujuk  TB terlewat  biaya/orang
+posterior > 0.5     3.19    0.23%       83.9%       0.4202
+optimal (grid)      1.41    8.63%       21.5%       0.1859
+aturan Bayes        1.42    8.48%       21.8%       0.1859
+ambang posterior = 0.0196

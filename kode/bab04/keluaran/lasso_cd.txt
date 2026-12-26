@@ -1,0 +1,14 @@
+fitur     NumPy  sklearn
+suhu      30.99   30.99
+suhu^2     6.00    6.00
+libur    -24.14  -24.14
+lembap     0.00    0.00
+acak1      0.00    0.00
+acak2      0.00    0.00
+acak3      0.00    0.00
+acak4      0.00    0.00
+acak5      0.00    0.00
+acak6     -0.00   -0.00
+acak7      0.00    0.00
+acak8      0.00    0.00
+selisih maks: 1.6e-04

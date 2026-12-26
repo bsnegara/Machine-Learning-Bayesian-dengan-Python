@@ -1,0 +1,4 @@
+satu pohon dalam    : RMSE log latih 0.062, uji 0.227
+bagging 100 pohon   : RMSE log uji 0.163
+random forest       : RMSE log uji 0.158, R2 OOB 0.884
+cakupan selang 90% antar-pohon: 0.92

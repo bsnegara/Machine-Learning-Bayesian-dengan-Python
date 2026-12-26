@@ -1,0 +1,4 @@
+Gaussian : mu = 54.45, sigma = 9.57, -logL = 239.0
+Student-t: mu = 52.20, skala = 2.23, nu = 1.45, -logL = 193.6
+median   : 52.38
+P(tempuh > 60 menit): Gaussian 0.281, Student-t 0.057, empiris 0.077

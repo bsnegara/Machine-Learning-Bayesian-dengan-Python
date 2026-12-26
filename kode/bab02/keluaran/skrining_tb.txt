@@ -1,0 +1,6 @@
+P(rontgen positif)    = 0.1575
+P(TB | positif)  PPV  = 0.0571
+P(sehat | negatif) NPV = 0.99881
+simulasi: 987 TB, 15742 positif, 885 TB di antara yang positif -> 0.0562
+rontgen + lalu TCM positif: P(TB) = 0.7273
+rontgen + lalu TCM negatif: P(TB) = 0.0074

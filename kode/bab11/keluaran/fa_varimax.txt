@@ -1,0 +1,11 @@
+ q | PPCA uji  |  FA uji
+ 1 |  -16.324 |  -16.263
+ 2 |  -15.697 |  -15.717
+ 3 |  -15.276 |  -15.261
+ 4 |  -15.270 |  -15.272
+ 6 |  -15.285 |  -15.297
+muatan FA setelah varimax (|muatan| > 0.35):
+  F1: syarat(-0.71), jelas_alur(-0.70), papan_info(-0.62), biaya(-0.57)
+  F2: sabar(-0.72), sapa(-0.70), sopan(-0.66), bantu(-0.55)
+  F3: antre(-0.73), tepat_waktu(-0.70), proses(-0.63), online(-0.55)
+varians khas butir (psi): [0.48 0.54 0.46 0.66] ...

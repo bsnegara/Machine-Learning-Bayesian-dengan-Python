@@ -1,0 +1,4 @@
+metode                    cakupan   dekat    jauh  lebar (juta)
+kuantil tanpa konformal     0.867   0.874   0.863         0.915
+konformal galat mutlak      0.909   0.864   0.933         1.088
+konformal kuantil (CQR)     0.901   0.892   0.906         0.986

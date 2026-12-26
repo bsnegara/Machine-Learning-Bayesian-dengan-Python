@@ -1,0 +1,8 @@
+rerata biasa: akurasi uji 0.968, NLL 0.085
+atensi      : akurasi uji 0.974, NLL 0.047
+contoh pesan uji: kata yang mendapat atensi >= 1%
+  jawa      -> jawa      p=1.00, 13 kata: opo 100%
+  jawa      -> jawa      p=1.00, 19 kata: ora 39%, pengin 47%, lunga 15%
+  indonesia -> sunda     p=0.51,  9 kata: di 96%, bus 2%, bus 2%
+skor atensi tertinggi: aia, baa, alah, kini, pai, nan, jo, awak
+skor atensi terendah : pekanbaru, masjid, jakarta, uang, kopi, dokter

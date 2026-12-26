@@ -1,0 +1,7 @@
+frekuensi hujan >= 20 mm: 0.191
+naive Bayes            ECE 0.183  Brier 0.2087  log-loss 0.656
+  + Platt              ECE 0.017  Brier 0.1535  log-loss 0.476
+  + isotonik           ECE 0.024  Brier 0.1542  log-loss 0.481
+hutan acak             ECE 0.023  Brier 0.1500  log-loss 0.468
+  + Platt              ECE 0.022  Brier 0.1495  log-loss 0.466
+  + isotonik           ECE 0.034  Brier 0.1511  log-loss 0.495

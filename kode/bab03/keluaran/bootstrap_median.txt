@@ -1,0 +1,2 @@
+median: galat baku bootstrap 0.64, selang 95% [51.38, 53.58]
+rerata: galat baku bootstrap 1.16, selang 95% [52.34, 56.90]

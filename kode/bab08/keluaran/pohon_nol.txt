@@ -1,0 +1,7 @@
+luas_bangunan <= 162.0?
+    ya  -> jarak_pusat <= 7.6?
+        ya  -> daun: n= 800, harga ~   572 juta
+        tdk -> daun: n= 625, harga ~   380 juta
+    tdk -> jarak_pusat <= 9.0?
+        ya  -> daun: n= 689, harga ~  1007 juta
+        tdk -> daun: n= 386, harga ~   671 juta

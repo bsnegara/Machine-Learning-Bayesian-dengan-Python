@@ -1,0 +1,4 @@
+rerata posterior eksak (grid): 0.787
+langkah  0.05: diterima 95.7%, rerata 0.752, ESS     12 dari 4000
+langkah  1.50: diterima 45.8%, rerata 0.785, ESS    948 dari 4000
+langkah 15.00: diterima  5.2%, rerata 0.783, ESS    165 dari 4000

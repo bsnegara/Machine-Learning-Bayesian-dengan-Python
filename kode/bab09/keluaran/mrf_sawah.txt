@@ -1,0 +1,4 @@
+akurasi data mentah: 0.795
+akurasi ICM        : 0.955
+akurasi Gibbs (P>0.5): 0.980
+piksel ragu (0.2<P<0.8): 0.025, akurasi di sana 0.69

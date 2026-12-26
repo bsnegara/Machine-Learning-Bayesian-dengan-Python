@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+# berkas data gambar dibangkitkan ulang oleh skrip
+gambar/**/*.dat
+gambar/**/*.png
+kode/bab13/sampel_hmc.npy

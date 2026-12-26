@@ -1,0 +1,5 @@
+P(pB > pA)          = 0.252
+E[pB - pA]          = -0.0333
+rugi harapan pilih A = 0.0047 klik/tayang
+rugi harapan pilih B = 0.0381 klik/tayang
+klik B per 1000 tayang: median 61, 90% [41, 84]

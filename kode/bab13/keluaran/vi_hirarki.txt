@@ -1,0 +1,6 @@
+iterasi    1: ELBO ~  -756.05
+iterasi  100: ELBO ~  -513.36
+iterasi  500: ELBO ~  -506.90
+iterasi 4000: ELBO ~  -506.59
+HMC : mu 1.55 (sd 0.20), tau 0.72 (sd 0.21), rerata sd peluang 0.053
+ADVI: mu 1.53 (sd 0.08), tau 0.64 (sd 0.09), rerata sd peluang 0.054

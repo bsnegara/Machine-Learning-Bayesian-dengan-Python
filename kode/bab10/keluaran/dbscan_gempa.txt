@@ -1,0 +1,6 @@
+DBSCAN: 4 klaster, 140 titik derau dari 860
+  klaster 0: 505 gempa, rentang   896 x  448 km
+  klaster 1:  72 gempa, rentang    55 x   61 km
+  klaster 2:  71 gempa, rentang    49 x   43 km
+  klaster 3:  72 gempa, rentang    46 x   48 km
+k-means K=4 ukuran klaster: [249 136 204 271]

@@ -1,0 +1,4 @@
+W1: galat relatif 1.6e-11
+b1: galat relatif 1.9e-11
+W2: galat relatif 2.1e-11
+b2: galat relatif 1.1e-11

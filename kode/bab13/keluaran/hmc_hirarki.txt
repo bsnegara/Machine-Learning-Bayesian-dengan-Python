@@ -1,0 +1,11 @@
+laju penerimaan per rantai: [0.92 0.93 0.94 0.94]
+mu : rerata 1.55, R-hat 1.000
+tau: rerata 0.72, R-hat 1.003
+R-hat terbesar untuk 18 peluang sembuh: 1.003
+ n   y   mentah  posterior  interval 90%     benar
+  9   9   1.000    0.877   [0.757, 0.963]   0.925
+ 12   5   0.417    0.606   [0.387, 0.789]   0.515
+ 15  11   0.733    0.772   [0.633, 0.880]   0.889
+ 46  43   0.935    0.901   [0.833, 0.955]   0.869
+150  94   0.627    0.641   [0.579, 0.702]   0.667
+RMSE terhadap peluang benar: mentah 0.076, hierarkis 0.057

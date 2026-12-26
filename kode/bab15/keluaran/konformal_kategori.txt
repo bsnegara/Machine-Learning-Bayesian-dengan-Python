@@ -1,0 +1,9 @@
+akurasi tebakan tunggal: 0.586
+target 80%: cakupan 0.776, rerata ukuran 1.59, ukuran 1/2/3/4: [0.47 0.48 0.05 0.  ]
+target 90%: cakupan 0.896, rerata ukuran 2.15, ukuran 1/2/3/4: [0.17 0.52 0.31 0.01]
+target 95%: cakupan 0.951, rerata ukuran 2.63, ukuran 1/2/3/4: [0.06 0.31 0.57 0.06]
+cakupan per kategori pada target 90%:
+  kering (n= 806): cakupan 0.939, rerata ukuran 2.00
+  ringan (n= 787): cakupan 0.970, rerata ukuran 2.21
+  sedang (n= 354): cakupan 0.754, rerata ukuran 2.32
+  lebat  (n=  53): cakupan 0.094, rerata ukuran 2.53

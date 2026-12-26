@@ -1,0 +1,4 @@
+prior 0.01: H = 0.0808 bit | I(rontgen) = 0.0199 | I(TCM) = 0.0420
+prior 0.10: H = 0.4690 bit | I(rontgen) = 0.1734 | I(TCM) = 0.3075
+prior 0.30: H = 0.8813 bit | I(rontgen) = 0.3868 | I(TCM) = 0.5949
+KL(p||q) = 0.2611 bit, KL(q||p) = 0.6184 bit

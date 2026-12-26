@@ -1,0 +1,2 @@
+P(Y|X=1) - P(Y|X=0)         = +0.0313  (promo tampak merugikan)
+P(Y|do(X=1)) - P(Y|do(X=0)) = -0.0424  (efek sebenarnya -0.04)

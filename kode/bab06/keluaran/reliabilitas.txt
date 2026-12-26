@@ -1,0 +1,3 @@
+logistik   : Brier 0.1067 | ECE 0.0108 | P maks 0.754
+naive Bayes: Brier 0.1206 | ECE 0.0622 | P maks 1.000
+Brier model konstan (prevalensi): 0.1140

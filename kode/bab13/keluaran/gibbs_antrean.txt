@@ -1,0 +1,4 @@
+rerata sampel 17.7 menit, simpangan baku sampel 9.2
+mu (rerata) : posterior 17.62, interval 90% [15.29, 19.95], R-hat 1.000
+sigma       : posterior  9.04, interval 90% [ 7.57, 10.83], R-hat 1.000
+P(rerata tunggu > 20 menit | data) = 0.047

@@ -1,0 +1,9 @@
+d=0: log ev  -205.87 | gamma  2.0 | sigma 34.05 | RMSE uji  36.32
+d=1: log ev  -176.76 | gamma  3.0 | sigma 14.02 | RMSE uji  15.13
+d=2: log ev  -174.44 | gamma  4.0 | sigma 11.59 | RMSE uji  13.24
+d=3: log ev  -179.01 | gamma  5.0 | sigma 11.57 | RMSE uji  12.54
+d=4: log ev  -184.12 | gamma  6.0 | sigma 11.74 | RMSE uji  12.56
+d=5: log ev  -189.15 | gamma  7.0 | sigma 11.91 | RMSE uji  12.46
+d=6: log ev  -193.94 | gamma  8.0 | sigma 12.07 | RMSE uji  14.47
+d=7: log ev  -198.39 | gamma  9.0 | sigma 12.25 | RMSE uji  15.19
+d=8: log ev  -202.66 | gamma  9.9 | sigma 12.42 | RMSE uji  67.00

@@ -1,0 +1,12 @@
+iterasi  1: ELBO   -39793.7
+iterasi  2: ELBO   -37624.9
+iterasi  5: ELBO   -35496.1
+iterasi 20: ELBO   -35017.2
+iterasi 60: ELBO   -35011.3
+kata teratas setiap topik:
+  topik 1: meteran, tagihan, bocor, pdam, mati, air, keruh
+  topik 2: pju, lampu, rawan, padam, tiang, kabel, malam
+  topik 3: jalan, macet, aspal, berlubang, genangan, drainase, rusak
+  topik 4: sampah, lalat, tps, angkut, truk, liar, bau
+aduan 0: proporsi topik [0.24 0.71 0.02 0.02], kata: air kabel lampu malam mati minggu pju segera tiang
+aduan 1: proporsi topik [0.02 0.52 0.44 0.02], kata: banjir jalan kabel lampu macet malam minggu rusak segera

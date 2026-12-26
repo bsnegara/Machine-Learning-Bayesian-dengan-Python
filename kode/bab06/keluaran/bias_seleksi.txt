@@ -1,0 +1,2 @@
+model terbaik di validasi: AUC validasi 0.748, AUC uji 0.615
+rerata 60 model         : AUC validasi 0.627, AUC uji 0.559

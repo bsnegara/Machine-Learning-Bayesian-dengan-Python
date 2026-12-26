@@ -1,0 +1,2 @@
+AUC lengkap 0.7435 | ringkas 0.7110
+selisih AUC: +0.0325, selang 95% [+0.0023, +0.0632], P(selisih <= 0) = 0.018

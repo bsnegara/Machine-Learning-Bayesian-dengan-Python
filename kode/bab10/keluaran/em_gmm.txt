@@ -1,0 +1,6 @@
+iterasi   0: log-likelihood  -5006.58
+iterasi  20: log-likelihood  -3838.64
+iterasi  30: log-likelihood  -3838.63
+scikit-learn   : log-likelihood  -3838.73
+bobot: [0.2   0.274 0.254 0.272] | rerata log recency: [1.09 1.59 3.18 4.82]
+pelanggan dengan responsibility maksimum < 0.7: 23 dari 1200

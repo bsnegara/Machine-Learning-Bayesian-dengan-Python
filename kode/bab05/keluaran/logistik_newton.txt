@@ -1,0 +1,8 @@
+konvergen dalam 7 iterasi
+fitur      w(NumPy)  w(sklearn)   galat baku  rasio odds per 1 sd
+bias         -1.582     -1.582       0.081      0.21
+ipk          -1.010     -1.010       0.081      0.36
+hadir        -0.687     -0.688       0.070      0.50
+kerja         0.335      0.336       0.066      1.40
+beasiswa     -0.383     -0.383       0.081      0.68
+jarak         0.335      0.335       0.068      1.40

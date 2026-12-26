@@ -1,0 +1,4 @@
+rentang skor SVM: [-8.50, 4.43] (bukan peluang)
+Platt: A = 1.64, B = -0.03
+sigmoid(f) naif: Brier 0.0743 | log loss 0.2490
+Platt          : Brier 0.0728 | log loss 0.2349

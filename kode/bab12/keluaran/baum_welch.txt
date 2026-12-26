@@ -1,0 +1,7 @@
+iterasi  0: log-likelihood   -2362.4
+iterasi  5: log-likelihood    1773.6
+iterasi 20: log-likelihood    1777.9
+iterasi 99: log-likelihood    1777.9
+diagonal A taksiran: [0.952 0.976 0.907]
+diagonal A benar   : [0.95 0.97 0.92]
+rerata magnitudo taksiran: [0.1  0.8  1.08] | benar: [0.1 0.8 1.1]
