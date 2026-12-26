@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Jika memakai kode ini, mohon kutip sebagai berikut."
+title: "Machine Learning Bayesian dengan Python: kode pendamping buku"
+authors:
+  - family-names: Negara
+    given-names: Benny Sukma
+type: software
+doi: 10.5281/zenodo.25649757
+repository-code: "https://github.com/bsnegara/Machine-Learning-Bayesian-dengan-Python"
+date-released: 2026-12-26
+preferred-citation:
+  type: book
+  title: "Machine Learning Bayesian dengan Python: Inferensi, Model Laten, dan Kuantifikasi Ketidakpastian"
+  authors:
+    - family-names: Negara
+      given-names: Benny Sukma
+  publisher:
+    name: Nalar Press Indonesia
+    city: Pekanbaru
+  year: 2027

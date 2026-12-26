@@ -1,5 +1,7 @@
 # Machine Learning Bayesian dengan Python
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25649757.svg)](https://doi.org/10.5281/zenodo.25649757)
+
 Kode pendamping buku **Machine Learning Bayesian dengan Python: Inferensi, Model Laten, dan Kuantifikasi Ketidakpastian**
 karya Benny Sukma Negara (Nalar Press Indonesia, 2027).
 
@@ -65,4 +67,10 @@ Catatan: `kode/bab13/vi_hirarki.py` memakai sampel yang disimpan `kode/bab13/hmc
 
 ## Mengutip
 
+Buku:
+
 > Negara, B. S. (2027). *Machine Learning Bayesian dengan Python: Inferensi, Model Laten, dan Kuantifikasi Ketidakpastian*. Pekanbaru: Nalar Press Indonesia.
+
+Kode:
+
+> Negara, B. S. (2026). *Machine Learning Bayesian dengan Python: kode pendamping buku* [Perangkat lunak]. Zenodo. https://doi.org/10.5281/zenodo.25649757
