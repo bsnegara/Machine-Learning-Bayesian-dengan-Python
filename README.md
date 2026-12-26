@@ -62,3 +62,7 @@ Catatan: `kode/bab13/vi_hirarki.py` memakai sampel yang disimpan `kode/bab13/hmc
 | 13 | Metropolis, Gibbs, HMC, inferensi variasional, LDA | puskesmas, antrean poli, aduan warga |
 | 14 | MLP dari nol, ansambel, atensi | digit meteran listrik, pesan empat bahasa |
 | 15 | Kalibrasi, prediksi konformal, keadilan | prakiraan hujan, sewa kos, seleksi beasiswa |
+
+## Mengutip
+
+> Negara, B. S. (2027). *Machine Learning Bayesian dengan Python: Inferensi, Model Laten, dan Kuantifikasi Ketidakpastian*. Pekanbaru: Nalar Press Indonesia.
